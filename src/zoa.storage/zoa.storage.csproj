@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\zoa.core\zoa.core.csproj" />
+  </ItemGroup>
+
+</Project>

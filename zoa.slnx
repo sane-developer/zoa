@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/zoa.core/zoa.core.csproj" />
+    <Project Path="src/zoa.storage/zoa.storage.csproj" />
+    <Project Path="src/zoa.terminal/zoa.terminal.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/zoa.core.tests/zoa.core.tests.csproj" />
+  </Folder>
+</Solution>
